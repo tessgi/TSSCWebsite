@@ -4,6 +4,74 @@ Save_as: tpub-by-month.html
 
 
 
+2026-12
+-------
+
+1. [PHOTOMETRIC VARIABILITY OF B-TYPE STARS IN THE YOUNG OPEN CLUSTER NGC 663](http://adsabs.harvard.edu/abs/2026Univ...12....9X)  
+Xiao, Xiangfang, Wang, Kun, Deng, Licai    
+2026, refereed ([2026Univ...12....9X](http://adsabs.harvard.edu/abs/2026Univ...12....9X))  
+
+2. [GSC 08227-00723: AN AH PIC-TYPE SYSTEM WITH AN UNUSUALLY LARGE POSITIVE SUPERHUMP EXCESS—IMPLICATIONS FOR TIDAL EFFECTS](http://adsabs.harvard.edu/abs/2026RAA....26l5012L)  
+Li, Xin, Sun, Yong-Kang    
+2026, refereed ([2026RAA....26l5012L](http://adsabs.harvard.edu/abs/2026RAA....26l5012L))  
+
+3. [DOES CUMULATIVE XUV UNIFY THE NEPTUNIAN DESERT?](http://adsabs.harvard.edu/abs/2026AJ....172..306J)  
+Jiang, Qunfeng    
+2026, refereed ([2026AJ....172..306J](http://adsabs.harvard.edu/abs/2026AJ....172..306J))  
+
+4. [A SAMPLE OF THICK-DISK STARS HOSTING HOT JUPITERS](http://adsabs.harvard.edu/abs/2026AJ....172..326D)  
+DiTomasso, Victoria, Yee, Samuel W., Rodríguez Martínez, Romy, et al.    
+2026, refereed ([2026AJ....172..326D](http://adsabs.harvard.edu/abs/2026AJ....172..326D))  
+
+5. [DEMOGRAPHICS OF CLOSE-IN TESS EXOPLANETS ORBITING FGK MAIN-SEQUENCE STARS - II. SPECTRAL-TYPE DEPENDENCE AND THE NEPTUNIAN LANDSCAPE](http://adsabs.harvard.edu/abs/2026MNRAS.553g2018C)  
+Cui, Kaiming, Armstrong, David J., Hadjigeorghiou, Andreas, et al.    
+2026, refereed ([2026MNRAS.553g2018C](http://adsabs.harvard.edu/abs/2026MNRAS.553g2018C))  
+
+6. [POSEIDON. III. THE ALIGNED ORBIT OF THE HOT NEPTUNE AROUND THE HOT STAR WASP-195](http://adsabs.harvard.edu/abs/2026AJ....172..291E)  
+Espinoza-Retamal, Juan I., Winn, Joshua N., Brahm, Rafael, et al.    
+2026, refereed ([2026AJ....172..291E](http://adsabs.harvard.edu/abs/2026AJ....172..291E))  
+
+7. [THE SLOWER ROTATION OF PLANET-HOSTING STARS REVISITED](http://adsabs.harvard.edu/abs/2026MNRAS.553g2119B)  
+Binnenfeld, Avraham, Sussholz, Amitay, Faigler, Simchon, et al.    
+2026, refereed ([2026MNRAS.553g2119B](http://adsabs.harvard.edu/abs/2026MNRAS.553g2119B))  
+
+8. [MAGNETIC ACTIVITY AS A DRIVER OF LOW-GRAVITY-LIKE SPECTRAL MORPHOLOGY IN LATE M DWARFS](http://adsabs.harvard.edu/abs/2026AJ....172..312L)  
+Lin, Chia-Lung, Apai, Dániel, Rackham, Benjamin V., et al.    
+2026, refereed ([2026AJ....172..312L](http://adsabs.harvard.edu/abs/2026AJ....172..312L))  
+
+9. [IDENTIFYING ACTIVE YOUNG STARS FROM THE LAMOST MRS AND TESS SURVEY](http://adsabs.harvard.edu/abs/2026ApJS..287...42X)  
+Xu, Fu-Kun, Gu, Shenghong, Xiang, Yue    
+2026, refereed ([2026ApJS..287...42X](http://adsabs.harvard.edu/abs/2026ApJS..287...42X))  
+
+10. [TWO VALIDATED PLANETS AND 179 CANDIDATES FROM A TESS FAINT STAR TRANSIT SEARCH IN THE ULTRASAT FIELDS](http://adsabs.harvard.edu/abs/2026AJ....172..337L)  
+Lastovka, Matthew, Barclay, Thomas, Wilson, Robert F., et al.    
+2026, refereed ([2026AJ....172..337L](http://adsabs.harvard.edu/abs/2026AJ....172..337L))  
+
+11. [TESS LIGHT CURVES OF CATACLYSMIC VARIABLES. VII. NEGATIVE SUPERHUMPS: AN UPDATE](http://adsabs.harvard.edu/abs/2026ApJS..287...63B)  
+Bruch, Albert    
+2026, refereed ([2026ApJS..287...63B](http://adsabs.harvard.edu/abs/2026ApJS..287...63B))  
+
+12. [FUNDAMENTAL AND ACTIVITY PARAMETERS OF SB2-DEBS FROM TESS AND GAIA DR3](http://adsabs.harvard.edu/abs/2026ApJS..287...58C)  
+Chen, Yue, Fu, Yanning, Feng, Haoran, et al.    
+2026, refereed ([2026ApJS..287...58C](http://adsabs.harvard.edu/abs/2026ApJS..287...58C))  
+
+13. [A MULTIWAVELENGTH VIEW OF SPLUS J102139.31-282247.5: AN X-RAY LUMINOUS AND ECLIPSING DWARF NOVA](http://adsabs.harvard.edu/abs/2026ApJ..1012..225D)  
+de Araújo, Amanda Silva, Lopes de Oliveira, Raimundo, Mukai, Koji, et al.    
+2026, refereed ([2026ApJ..1012..225D](http://adsabs.harvard.edu/abs/2026ApJ..1012..225D))  
+
+14. [STUDIES OF TWO POST COMMON ENVELOPE BINARY STARS](http://adsabs.harvard.edu/abs/2026MNRAS.553g1706K)  
+Koen, C., Kniazev, A.    
+2026, refereed ([2026MNRAS.553g1706K](http://adsabs.harvard.edu/abs/2026MNRAS.553g1706K))  
+
+15. [A STUDY OF THREE INTRINSICALLY LUMINOUS LONG-PERIOD INTERACTING ECLIPSING BINARIES IN THE GALAXY AND THE SMALL MAGELLANIC CLOUD](http://adsabs.harvard.edu/abs/2026AJ....172..317D)  
+Davidge, T. J.    
+2026, refereed ([2026AJ....172..317D](http://adsabs.harvard.edu/abs/2026AJ....172..317D))  
+
+16. [TWO-STAGE DISRUPTION OF RESONANT CHAINS](http://adsabs.harvard.edu/abs/2026MNRAS.553g1884C)  
+Choksi, Nick, Lithwick, Yoram, Chiang, Eugene, et al.    
+2026, refereed ([2026MNRAS.553g1884C](http://adsabs.harvard.edu/abs/2026MNRAS.553g1884C))  
+
+
 2026-11
 -------
 
@@ -378,6 +446,182 @@ Pamos Ortega, David
 93. [ASASSN-15AF: AN ECLIPSING CATACLYSMIC VARIABLE ABOVE THE PERIOD GAP SHOWING BOTH POSITIVE AND NEGATIVE SUPERHUMP-LIKE SIGNALS](http://adsabs.harvard.edu/abs/2026arXiv261119093O)  
 Ogunwale, Bisi Bernard, Shara, Michael, Shporer, Avi, et al.    
 2026, not refereed ([2026arXiv261119093O](http://adsabs.harvard.edu/abs/2026arXiv261119093O))  
+
+94. [ASTEROSEISMOLOGY OF THE HIGH-AMPLITUDE Δ SCUTI STAR EH LIBRAE](http://adsabs.harvard.edu/abs/2026ApJ..1011...23X)  
+Xie, Xiran, Fu, Jianning, Meng, Gang, et al.    
+2026, refereed ([2026ApJ..1011...23X](http://adsabs.harvard.edu/abs/2026ApJ..1011...23X))  
+
+95. [THE SENSITIVITY OF TESS TO TRANSITING PLANETS IN TOIS WITH CLOSE-IN STELLAR COMPANIONS](http://adsabs.harvard.edu/abs/2026AJ....172..279L)  
+Littlefield, Colin, Lester, Kathryn V., Ciardi, David R., et al.    
+2026, refereed ([2026AJ....172..279L](http://adsabs.harvard.edu/abs/2026AJ....172..279L))  
+
+96. [CLASSICAL NOVA V1405 CAS HAD M<SUB>EJECTA</SUB> &GT; M<SUB>ACCRETED</SUB> AND SO IS UNLIKELY TO BE A TYPE IA SUPERNOVA PROGENITOR](http://adsabs.harvard.edu/abs/2026ApJ..1011...35S)  
+Schaefer, Bradley E.    
+2026, refereed ([2026ApJ..1011...35S](http://adsabs.harvard.edu/abs/2026ApJ..1011...35S))  
+
+97. [TEN HEARTBEAT STARS WITH TIDALLY EXCITED OSCILLATIONS IDENTIFIED IN TESS PHOTOMETRY](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2009W)  
+Wang, Tao, Qian, Sheng-Bang, Li, Min-Yu, et al.    
+2026, refereed ([2026MNRAS.tmp.2009W](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2009W))  
+
+98. [A CATALOG AND STATISTICAL OVERVIEW OF TESS ECLIPSING BINARIES: STELLAR AND ORBITAL PARAMETERS WITH SPECTROSCOPIC CONSTRAINTS](http://adsabs.harvard.edu/abs/2026Univ...12..358W)  
+Wang, Xinyu, Lei, Yajuan, Zhang, Yanxia, et al.    
+2026, refereed ([2026Univ...12..358W](http://adsabs.harvard.edu/abs/2026Univ...12..358W))  
+
+99. [EVIDENCE FOR AN EVOLVING SURFACE ON THE PARTLY BURNT RUNAWAY STELLAR REMNANT GD 492](http://adsabs.harvard.edu/abs/2026arXiv261133301D)  
+Dsouza, Reuben, Hermes, J. J., Gänsicke, Boris T., et al.    
+2026, not refereed ([2026arXiv261133301D](http://adsabs.harvard.edu/abs/2026arXiv261133301D))  
+
+100. [THE GAPS PROGRAMME AT TNG. LXXXIII. ORBITAL REFINEMENT AND ATMOSPHERIC INVESTIGATION OF TOI-1518 B (BD+66 1610 B)](http://adsabs.harvard.edu/abs/2026arXiv261127589M)  
+M., D'Arpa, C., Biassoni, F., et al.    
+2026, not refereed ([2026arXiv261127589M](http://adsabs.harvard.edu/abs/2026arXiv261127589M))  
+
+101. [TESS DISCOVERS AN ECLIPSE OF THE BE STAR V1294 AQL (= HD 184279) BY ITS NOT-SO-SMALL, LOW-MASS COMPANION](http://adsabs.harvard.edu/abs/2026arXiv261132909L)  
+Labadie-Bartz, J., Baade, D., Rivinius, Th., et al.    
+2026, not refereed ([2026arXiv261132909L](http://adsabs.harvard.edu/abs/2026arXiv261132909L))  
+
+102. [THE BANANA PROJECT: A SUPER-JUPITER ON A 6.7-YEAR CIRCUMBINARY ORBIT](http://adsabs.harvard.edu/abs/2026arXiv261141553A)  
+Albrecht, Simon H., Dong, Subo, Winn, Joshua N., et al.    
+2026, not refereed ([2026arXiv261141553A](http://adsabs.harvard.edu/abs/2026arXiv261141553A))  
+
+103. [A TESS SEARCH FOR OPTICAL VARIABILITY IN INTERMEDIATE-MASS BLACK HOLE CANDIDATES](http://adsabs.harvard.edu/abs/2026arXiv261127890Y)  
+Yao, Jinghuai, Zuo, Wenwen, Guo, Hengxiao, et al.    
+2026, not refereed ([2026arXiv261127890Y](http://adsabs.harvard.edu/abs/2026arXiv261127890Y))  
+
+104. [HEARTBEAT BINARY CATALOG IDENTIFIED VIA CONVOLUTIONAL NEURAL NETWORKS](http://adsabs.harvard.edu/abs/2026arXiv261137910K)  
+Kalapotharakou, Georgia, Olmschenk, Greg, Solanki, Siddhant, et al.    
+2026, not refereed ([2026arXiv261137910K](http://adsabs.harvard.edu/abs/2026arXiv261137910K))  
+
+105. [REVISITING TOI-2120 B: UPDATED MASS AND RADIUS CONSTRAINTS ON A SUB-NEPTUNE ORBITING AN M4 DWARF](http://adsabs.harvard.edu/abs/2026arXiv261131406F)  
+Fernandes, Rachel B., Lin, Andrea S. J., Robertson, Paul, et al.    
+2026, not refereed ([2026arXiv261131406F](http://adsabs.harvard.edu/abs/2026arXiv261131406F))  
+
+106. [THE GAPS PROGRAMME AT TNG: LXXX. CHARACTERISATION OF THE 400 MYR OLD MULTI-PLANET SYSTEM K2-233](http://adsabs.harvard.edu/abs/2026A&A...715A.237F)  
+Fardella, V., Benatti, S., Spinelli, R., et al.    
+2026, refereed ([2026A&A...715A.237F](http://adsabs.harvard.edu/abs/2026A&A...715A.237F))  
+
+107. [CHARACTERISATION OF B-TYPE STARS IN FOUR YOUNG GALACTIC OPEN CLUSTERS. II. PHOTOMETRIC VARIABILITY WITH TESS AND IDENTIFICATION OF PULSATING STARS](http://adsabs.harvard.edu/abs/2026arXiv261127680N)  
+Nardini, Federica, Bowman, Dominic M., Bodensteiner, Julia, et al.    
+2026, not refereed ([2026arXiv261127680N](http://adsabs.harvard.edu/abs/2026arXiv261127680N))  
+
+108. [A JUPITER-LIKE RADIO AURORA IN THE L3.5 DWARF LSPM J0036+1821](http://adsabs.harvard.edu/abs/2026A&A...715A.365M)  
+Martín-Carrero, D., Climent, J. B., Miles-Páez, P. A., et al.    
+2026, refereed ([2026A&A...715A.365M](http://adsabs.harvard.edu/abs/2026A&A...715A.365M))  
+
+109. [ASTEROSEISMIC PROPERTIES OF YOUNG PULSATORS IN THE PERSEUS MOLECULAR CLOUD: DISCOVERY OF PERIOD-SPACING PATTERNS IN HD 281229](http://adsabs.harvard.edu/abs/2026A&A...715A.393W)  
+Wadhwa, Saakshi, Fritzewski, Dario J., Li, Gang, et al.    
+2026, refereed ([2026A&A...715A.393W](http://adsabs.harvard.edu/abs/2026A&A...715A.393W))  
+
+110. [PHOTOMETRIC VARIABILITY OF BLUE SUPERGIANTS: CONSTRAINTS ON STELLAR MASSES AND EVOLUTIONARY STAGES](http://adsabs.harvard.edu/abs/2026A&A...715A.315A)  
+Alberici Adam, A., Cidale, L. S., Kourniotis, M., et al.    
+2026, refereed ([2026A&A...715A.315A](http://adsabs.harvard.edu/abs/2026A&A...715A.315A))  
+
+111. [PROBING MASSIVE STAR FORMATION WITH INTRINSIC MULTIPLICITY CONSTRAINTS FROM TESS ECLIPSING BINARIES](http://adsabs.harvard.edu/abs/2026A&A...715A.367V)  
+Vrancken, Jasmine, Kemp, Alex, Tkachenko, Andrew, et al.    
+2026, refereed ([2026A&A...715A.367V](http://adsabs.harvard.edu/abs/2026A&A...715A.367V))  
+
+112. [ROTATION AND OUTBURST-LIKE BRIGHTENINGS IN ZZ CETI STARS OBSERVED BY TESS](http://adsabs.harvard.edu/abs/2026A&A...715A.387B)  
+Bognár, Zsófia, Sódor, Ádám    
+2026, refereed ([2026A&A...715A.387B](http://adsabs.harvard.edu/abs/2026A&A...715A.387B))  
+
+113. [ON THE ORIGIN OF THE SHORT-PERIOD BLUE STRAGGLER STARS IN COLLINDER 261: A BINARY EVOLUTION APPROACH](http://adsabs.harvard.edu/abs/2026ApJ..1012..167E)  
+Echeveste, M., Rain, M. J., Carraro, G., et al.    
+2026, refereed ([2026ApJ..1012..167E](http://adsabs.harvard.edu/abs/2026ApJ..1012..167E))  
+
+114. [EPRV ASTEROSEISMOLOGY OF THE K DWARFS GJ 570 A AND GJ 783 A WITH ESPRESSO: EMPIRICAL MODE-AMPLITUDE SCALING IN TENSION WITH 3D CONVECTION SIMULATIONS](http://adsabs.harvard.edu/abs/2026A&A...715A.286C)  
+Campante, T. L., Zhou, Y., Li, Y., et al.    
+2026, refereed ([2026A&A...715A.286C](http://adsabs.harvard.edu/abs/2026A&A...715A.286C))  
+
+115. [THE ECLIPSING $Γ$ DORADUS STAR VZ CANUM VENATICORUM](http://adsabs.harvard.edu/abs/2026arXiv261131928L)  
+Lee, Jae Woo    
+2026, not refereed ([2026arXiv261131928L](http://adsabs.harvard.edu/abs/2026arXiv261131928L))  
+
+116. [ATMOSPHERIC CONSTRAINTS AND TRANSIT-TIMING VARIATIONS OF HAT-P-36 B OVER 14 YEARS](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2050J)  
+Janiak, Ida A., Kerins, Eamonn, Awiphan, Supachai, et al.    
+2026, refereed ([2026MNRAS.tmp.2050J](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2050J))  
+
+117. [STELLAR FLARES RATHER THAN HIGH T<SUB>INT</SUB> AS POSSIBLE CAUSE FOR THE MISSING METHANE IN YOUNG EXOPLANETS: THE CASE STUDY OF V1298 TAU B](http://adsabs.harvard.edu/abs/2026ApJ..1012L...8A)  
+Adams, Danica, Roy, Pierre-Alexis, Schlichting, Hilke E., et al.    
+2026, refereed ([2026ApJ..1012L...8A](http://adsabs.harvard.edu/abs/2026ApJ..1012L...8A))  
+
+118. [CORALIE RADIAL VELOCITY SEARCH FOR COMPANIONS AROUND EVOLVED STARS (CASCADES) VI. REVISED MASSES AND HOMOGENEOUS ESTIMATION OF THE STELLAR PARAMETERS OF 583 RED GIANTS](http://adsabs.harvard.edu/abs/2026arXiv261132831F)  
+Fontanet, Emile, Udry, Stéphane, Ségransan, Damien, et al.    
+2026, not refereed ([2026arXiv261132831F](http://adsabs.harvard.edu/abs/2026arXiv261132831F))  
+
+119. [PERFORMANCE OF AN AUTOREGRESSIVE PLANET SEARCH METHODOLOGY ON SIMULATED PLATO LIGHT CURVES](http://adsabs.harvard.edu/abs/2026A&A...715A.261F)  
+Feigelson, Eric D., Montalto, Marco, Talens, Geert Jan, et al.    
+2026, refereed ([2026A&A...715A.261F](http://adsabs.harvard.edu/abs/2026A&A...715A.261F))  
+
+120. [MAGELLAN PFS DISCOVERY OF A COLD GAS GIANT EXOPLANET LIKELY FORMED BY A GAS DISK GRAVITATIONAL INSTABILITY](http://adsabs.harvard.edu/abs/2026ApJ..1012L...9B)  
+Boss, Alan P., Butler, R. Paul, Teske, Johanna K., et al.    
+2026, refereed ([2026ApJ..1012L...9B](http://adsabs.harvard.edu/abs/2026ApJ..1012L...9B))  
+
+121. [ESTIMATING M DWARF AGES USING THEIR TRANSITING BROWN DWARF COMPANIONS](http://adsabs.harvard.edu/abs/2026arXiv261130451G)  
+Gupta, Aryan, Giacalone, Steven, Winn, Joshua N., et al.    
+2026, not refereed ([2026arXiv261130451G](http://adsabs.harvard.edu/abs/2026arXiv261130451G))  
+
+122. [THE FIRST ADOLESCENT SUPER-EARTH-SIZED MULTI-PLANET SYSTEM AROUND AN M DWARF: TOI-2079](http://adsabs.harvard.edu/abs/2026arXiv261127522P)  
+Peláez-Torres, A., Pozuelos, F. J., Esparza-Borges, E., et al.    
+2026, not refereed ([2026arXiv261127522P](http://adsabs.harvard.edu/abs/2026arXiv261127522P))  
+
+123. [HOT JUPITER TOI-1333 AB IS APPARENTLY ALIGNED WITH ITS STAR'S SPIN, BUT MISALIGNED WITH ITS WIDE BINARY COMPANION](http://adsabs.harvard.edu/abs/2026arXiv261128207G)  
+Gaibor, Yadira S., Vanderburg, Andrew, Schulte, Jack, et al.    
+2026, not refereed ([2026arXiv261128207G](http://adsabs.harvard.edu/abs/2026arXiv261128207G))  
+
+124. [A HOMOGENEOUS MASS CAMPAIGN OF TRANSITING SUB-NEPTUNES AROUND FGK STARS](http://adsabs.harvard.edu/abs/2026arXiv261132356L)  
+Lamontagne, Pierrot, Luque, Rafael, Figueira, Pedro, et al.    
+2026, not refereed ([2026arXiv261132356L](http://adsabs.harvard.edu/abs/2026arXiv261132356L))  
+
+125. [A COMPREHENSIVE REANALYSIS OF HD 99458: NOT A MAGNETIC AP STAR BUT AN OSCILLATING ALGOL WITH ONGOING MASS TRANSFER](http://adsabs.harvard.edu/abs/2026A&A...715A.354S)  
+Semenko, E., Mikulášek, Z., Mkrtichian, D., et al.    
+2026, refereed ([2026A&A...715A.354S](http://adsabs.harvard.edu/abs/2026A&A...715A.354S))  
+
+126. [THE HIGH-ECCENTRICITY EXOPLANET HD 80606 B: PROBING GENERAL RELATIVISTIC APSIDAL PRECESSION AND TIDAL EFFECTS](http://adsabs.harvard.edu/abs/2026arXiv261140212B)  
+Buelens, Siska-Lut, Thygesen, Erica, Heidari, Neda, et al.    
+2026, not refereed ([2026arXiv261140212B](http://adsabs.harvard.edu/abs/2026arXiv261140212B))  
+
+127. [ASTEROSEISMIC INVESTIGATION OF INTERMEDIATE AGE OPEN STAR CLUSTER NGC 2126](http://adsabs.harvard.edu/abs/2026arXiv261129291D)  
+Dileep, Athul, Joshi, Santosh, Lampens, Patricia, et al.    
+2026, not refereed ([2026arXiv261129291D](http://adsabs.harvard.edu/abs/2026arXiv261129291D))  
+
+128. [AN ECCENTRIC AND MISALIGNED WARM JUPITER WITH EVIDENCE FOR A PERTURBING PLANET](http://adsabs.harvard.edu/abs/2026arXiv261200452D)  
+Dong, Jiayin, Wang, Songhu, Raetz, Manfred    
+2026, not refereed ([2026arXiv261200452D](http://adsabs.harvard.edu/abs/2026arXiv261200452D))  
+
+129. [WHY THE ECLIPSES SWITCHED OFF: NODAL PRECESSION IN A MISALIGNED TRIPLE](http://adsabs.harvard.edu/abs/2026arXiv261141608D)  
+Duan, Xiao-Wei, Xiao, Guang-Yao, Feng, Fabo    
+2026, not refereed ([2026arXiv261141608D](http://adsabs.harvard.edu/abs/2026arXiv261141608D))  
+
+130. [MINING THE TIME AXIS WITH TRON. IV. MEERKAT DETECTS A RADIO BURST FROM A NEARBY M DWARF](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2083R)  
+Ramaila, A. J. T., Smirnov, O. M., Myburgh, T., et al.    
+2026, refereed ([2026MNRAS.tmp.2083R](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2083R))  
+
+131. [THE W TRANSFORM: AN ADDITIONAL POWERFUL TOOL FOR ASTROPHYSICAL TIME-SERIES ANALYSIS](http://adsabs.harvard.edu/abs/2026arXiv261132699D)  
+de Lima, P. D. S., Fontinele, D. O., Gomes, R. L., et al.    
+2026, not refereed ([2026arXiv261132699D](http://adsabs.harvard.edu/abs/2026arXiv261132699D))  
+
+132. [A CATALOG OF BETA CEP STARS AND THEIR CHARACTERIZATION](http://adsabs.harvard.edu/abs/2026arXiv261140093S)  
+Shitrit, Noi, Handler, Gerald, Arcavi, Iair, et al.    
+2026, not refereed ([2026arXiv261140093S](http://adsabs.harvard.edu/abs/2026arXiv261140093S))  
+
+133. [PHOTOMETRIC CHARACTERISATION AND EVOLUTIONARY STATE INVESTIGATION OF THE LOW MASS-RATIO CONTACT BINARY FASTT 1558](http://adsabs.harvard.edu/abs/2026arXiv261132296B)  
+Baruah, Anurag, Pahari, Mayukh, Pranshu, Kumar, et al.    
+2026, not refereed ([2026arXiv261132296B](http://adsabs.harvard.edu/abs/2026arXiv261132296B))  
+
+134. [PHOTO-CAT - PHOTOMETRIC CONTAMINATION ANALYZER TOOL: A HIGH-PERFORMANCE FRAMEWORK FOR PHOTOMETRIC CONTAMINATION ASSESSMENT](http://adsabs.harvard.edu/abs/2026arXiv261127677G)  
+Galletta, G., Favata, F., Bradley, L., et al.    
+2026, not refereed ([2026arXiv261127677G](http://adsabs.harvard.edu/abs/2026arXiv261127677G))  
+
+135. [GAIA IN TECHNICOLOR. II. OVERLOOKED POST-COMMON-ENVELOPE HOT SUBDWARF BINARY CANDIDATES IDENTIFIED FROM THEIR VARIABILITY-ENCODED CMD TRAJECTORIES](http://adsabs.harvard.edu/abs/2026arXiv261141828K)  
+Kirby, Bennett C., Barlow, Brad N., Trbonja, Violet    
+2026, not refereed ([2026arXiv261141828K](http://adsabs.harvard.edu/abs/2026arXiv261141828K))  
+
+136. [4MIDABLE-HR: SCIENCE MOTIVATION AND OVERVIEW OF THE 4MOST MILKY WAY DISK AND BULGE HIGH-RESOLUTION SURVEY. STELLAR PHYSICS, STAR-PLANET CONNECTION, AND GALACTIC ARCHAEOLOGY](http://adsabs.harvard.edu/abs/2026arXiv261135043B)  
+Bergemann, M., Bensby, T., Gerber, J., et al.    
+2026, not refereed ([2026arXiv261135043B](http://adsabs.harvard.edu/abs/2026arXiv261135043B))  
+
+137. [GETTING ACTIVE: AN X-RAY CENSUS OF RED GIANT STARS](http://adsabs.harvard.edu/abs/2026arXiv261200141S)  
+Shariat, Cheyanne, El-Badry, Kareem, Fuller, Jim, et al.    
+2026, not refereed ([2026arXiv261200141S](http://adsabs.harvard.edu/abs/2026arXiv261200141S))  
 
 
 2026-10

@@ -4,6 +4,34 @@ Save_as: tpub-exoplanets-by-month.html
 
 
 
+2026-12
+-------
+
+1. [DOES CUMULATIVE XUV UNIFY THE NEPTUNIAN DESERT?](http://adsabs.harvard.edu/abs/2026AJ....172..306J)  
+Jiang, Qunfeng    
+2026, refereed ([2026AJ....172..306J](http://adsabs.harvard.edu/abs/2026AJ....172..306J))  
+
+2. [A SAMPLE OF THICK-DISK STARS HOSTING HOT JUPITERS](http://adsabs.harvard.edu/abs/2026AJ....172..326D)  
+DiTomasso, Victoria, Yee, Samuel W., Rodríguez Martínez, Romy, et al.    
+2026, refereed ([2026AJ....172..326D](http://adsabs.harvard.edu/abs/2026AJ....172..326D))  
+
+3. [DEMOGRAPHICS OF CLOSE-IN TESS EXOPLANETS ORBITING FGK MAIN-SEQUENCE STARS - II. SPECTRAL-TYPE DEPENDENCE AND THE NEPTUNIAN LANDSCAPE](http://adsabs.harvard.edu/abs/2026MNRAS.553g2018C)  
+Cui, Kaiming, Armstrong, David J., Hadjigeorghiou, Andreas, et al.    
+2026, refereed ([2026MNRAS.553g2018C](http://adsabs.harvard.edu/abs/2026MNRAS.553g2018C))  
+
+4. [POSEIDON. III. THE ALIGNED ORBIT OF THE HOT NEPTUNE AROUND THE HOT STAR WASP-195](http://adsabs.harvard.edu/abs/2026AJ....172..291E)  
+Espinoza-Retamal, Juan I., Winn, Joshua N., Brahm, Rafael, et al.    
+2026, refereed ([2026AJ....172..291E](http://adsabs.harvard.edu/abs/2026AJ....172..291E))  
+
+5. [TWO VALIDATED PLANETS AND 179 CANDIDATES FROM A TESS FAINT STAR TRANSIT SEARCH IN THE ULTRASAT FIELDS](http://adsabs.harvard.edu/abs/2026AJ....172..337L)  
+Lastovka, Matthew, Barclay, Thomas, Wilson, Robert F., et al.    
+2026, refereed ([2026AJ....172..337L](http://adsabs.harvard.edu/abs/2026AJ....172..337L))  
+
+6. [TWO-STAGE DISRUPTION OF RESONANT CHAINS](http://adsabs.harvard.edu/abs/2026MNRAS.553g1884C)  
+Choksi, Nick, Lithwick, Yoram, Chiang, Eugene, et al.    
+2026, refereed ([2026MNRAS.553g1884C](http://adsabs.harvard.edu/abs/2026MNRAS.553g1884C))  
+
+
 2026-11
 -------
 
@@ -146,6 +174,62 @@ Zhang, Jingwen, Millar-Blanchaer, Maxwell A., Bowler, Brendan P., et al.
 35. [VALIDATION OF ARIEL CANDIDATES ORBITING K-M STARS](http://adsabs.harvard.edu/abs/2026arXiv261120785P)  
 Piccinini, Giulia, Di Maio, Claudia, Micela, Giuseppina, et al.    
 2026, not refereed ([2026arXiv261120785P](http://adsabs.harvard.edu/abs/2026arXiv261120785P))  
+
+36. [THE SENSITIVITY OF TESS TO TRANSITING PLANETS IN TOIS WITH CLOSE-IN STELLAR COMPANIONS](http://adsabs.harvard.edu/abs/2026AJ....172..279L)  
+Littlefield, Colin, Lester, Kathryn V., Ciardi, David R., et al.    
+2026, refereed ([2026AJ....172..279L](http://adsabs.harvard.edu/abs/2026AJ....172..279L))  
+
+37. [THE GAPS PROGRAMME AT TNG. LXXXIII. ORBITAL REFINEMENT AND ATMOSPHERIC INVESTIGATION OF TOI-1518 B (BD+66 1610 B)](http://adsabs.harvard.edu/abs/2026arXiv261127589M)  
+M., D'Arpa, C., Biassoni, F., et al.    
+2026, not refereed ([2026arXiv261127589M](http://adsabs.harvard.edu/abs/2026arXiv261127589M))  
+
+38. [THE BANANA PROJECT: A SUPER-JUPITER ON A 6.7-YEAR CIRCUMBINARY ORBIT](http://adsabs.harvard.edu/abs/2026arXiv261141553A)  
+Albrecht, Simon H., Dong, Subo, Winn, Joshua N., et al.    
+2026, not refereed ([2026arXiv261141553A](http://adsabs.harvard.edu/abs/2026arXiv261141553A))  
+
+39. [REVISITING TOI-2120 B: UPDATED MASS AND RADIUS CONSTRAINTS ON A SUB-NEPTUNE ORBITING AN M4 DWARF](http://adsabs.harvard.edu/abs/2026arXiv261131406F)  
+Fernandes, Rachel B., Lin, Andrea S. J., Robertson, Paul, et al.    
+2026, not refereed ([2026arXiv261131406F](http://adsabs.harvard.edu/abs/2026arXiv261131406F))  
+
+40. [THE GAPS PROGRAMME AT TNG: LXXX. CHARACTERISATION OF THE 400 MYR OLD MULTI-PLANET SYSTEM K2-233](http://adsabs.harvard.edu/abs/2026A&A...715A.237F)  
+Fardella, V., Benatti, S., Spinelli, R., et al.    
+2026, refereed ([2026A&A...715A.237F](http://adsabs.harvard.edu/abs/2026A&A...715A.237F))  
+
+41. [ATMOSPHERIC CONSTRAINTS AND TRANSIT-TIMING VARIATIONS OF HAT-P-36 B OVER 14 YEARS](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2050J)  
+Janiak, Ida A., Kerins, Eamonn, Awiphan, Supachai, et al.    
+2026, refereed ([2026MNRAS.tmp.2050J](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2050J))  
+
+42. [STELLAR FLARES RATHER THAN HIGH T<SUB>INT</SUB> AS POSSIBLE CAUSE FOR THE MISSING METHANE IN YOUNG EXOPLANETS: THE CASE STUDY OF V1298 TAU B](http://adsabs.harvard.edu/abs/2026ApJ..1012L...8A)  
+Adams, Danica, Roy, Pierre-Alexis, Schlichting, Hilke E., et al.    
+2026, refereed ([2026ApJ..1012L...8A](http://adsabs.harvard.edu/abs/2026ApJ..1012L...8A))  
+
+43. [PERFORMANCE OF AN AUTOREGRESSIVE PLANET SEARCH METHODOLOGY ON SIMULATED PLATO LIGHT CURVES](http://adsabs.harvard.edu/abs/2026A&A...715A.261F)  
+Feigelson, Eric D., Montalto, Marco, Talens, Geert Jan, et al.    
+2026, refereed ([2026A&A...715A.261F](http://adsabs.harvard.edu/abs/2026A&A...715A.261F))  
+
+44. [MAGELLAN PFS DISCOVERY OF A COLD GAS GIANT EXOPLANET LIKELY FORMED BY A GAS DISK GRAVITATIONAL INSTABILITY](http://adsabs.harvard.edu/abs/2026ApJ..1012L...9B)  
+Boss, Alan P., Butler, R. Paul, Teske, Johanna K., et al.    
+2026, refereed ([2026ApJ..1012L...9B](http://adsabs.harvard.edu/abs/2026ApJ..1012L...9B))  
+
+45. [THE FIRST ADOLESCENT SUPER-EARTH-SIZED MULTI-PLANET SYSTEM AROUND AN M DWARF: TOI-2079](http://adsabs.harvard.edu/abs/2026arXiv261127522P)  
+Peláez-Torres, A., Pozuelos, F. J., Esparza-Borges, E., et al.    
+2026, not refereed ([2026arXiv261127522P](http://adsabs.harvard.edu/abs/2026arXiv261127522P))  
+
+46. [HOT JUPITER TOI-1333 AB IS APPARENTLY ALIGNED WITH ITS STAR'S SPIN, BUT MISALIGNED WITH ITS WIDE BINARY COMPANION](http://adsabs.harvard.edu/abs/2026arXiv261128207G)  
+Gaibor, Yadira S., Vanderburg, Andrew, Schulte, Jack, et al.    
+2026, not refereed ([2026arXiv261128207G](http://adsabs.harvard.edu/abs/2026arXiv261128207G))  
+
+47. [A HOMOGENEOUS MASS CAMPAIGN OF TRANSITING SUB-NEPTUNES AROUND FGK STARS](http://adsabs.harvard.edu/abs/2026arXiv261132356L)  
+Lamontagne, Pierrot, Luque, Rafael, Figueira, Pedro, et al.    
+2026, not refereed ([2026arXiv261132356L](http://adsabs.harvard.edu/abs/2026arXiv261132356L))  
+
+48. [THE HIGH-ECCENTRICITY EXOPLANET HD 80606 B: PROBING GENERAL RELATIVISTIC APSIDAL PRECESSION AND TIDAL EFFECTS](http://adsabs.harvard.edu/abs/2026arXiv261140212B)  
+Buelens, Siska-Lut, Thygesen, Erica, Heidari, Neda, et al.    
+2026, not refereed ([2026arXiv261140212B](http://adsabs.harvard.edu/abs/2026arXiv261140212B))  
+
+49. [AN ECCENTRIC AND MISALIGNED WARM JUPITER WITH EVIDENCE FOR A PERTURBING PLANET](http://adsabs.harvard.edu/abs/2026arXiv261200452D)  
+Dong, Jiayin, Wang, Songhu, Raetz, Manfred    
+2026, not refereed ([2026arXiv261200452D](http://adsabs.harvard.edu/abs/2026arXiv261200452D))  
 
 
 2026-10
