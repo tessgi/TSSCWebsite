@@ -111,6 +111,12 @@ Save_as: data_release_notes.html
 	<option value="sector-1751">1751</option>
 	<option value="sector-100">100</option>
 	<option value="sector-101">101</option>
+  <option value="sector-102">102</option>
+  <option value="sector-103">103</option>
+  <option value="sector-104">104</option>
+  <option value="sector-105">105</option>
+  <option value="sector-106">106</option>
+  <option value="sector-107">107</option>
 
       </select>
     </form>
@@ -525,6 +531,30 @@ Save_as: data_release_notes.html
 
     <div id="sector-101" class="drn">
       {! data-release-notes/sector_101.html !}
+    </div>
+
+    <div id="sector-102" class="drn">
+      {! data-release-notes/sector_102.html !}
+    </div>
+
+      <div id="sector-103" class="drn">
+      {! data-release-notes/sector_103.html !}
+    </div>
+
+    <div id="sector-104" class="drn">
+      {! data-release-notes/sector_104.html !}
+    </div>
+
+    <div id="sector-105" class="drn">
+      {! data-release-notes/sector_105.html !}
+    </div>
+
+    <div id="sector-106" class="drn">
+      {! data-release-notes/sector_106.html !}
+    </div>
+
+    <div id="sector-107" class="drn">
+      {! data-release-notes/sector_107.html !}
     </div>
 
   </div>
