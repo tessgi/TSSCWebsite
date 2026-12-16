@@ -1,13 +1,3 @@
-# TESS Program G09004
-
-Title: A Magnitude Limited Sample Of M Dwarfs To Constrain The Super-Earth Rate Across The Fully Convective Boundary
-
-PI: Theissen, Christopher - University Of California (San Diego)
-
-Type: SMALL
-
-Summary: Recent pebble accretion models have estimated that the occurrence of Earth/super-Earth planets (1-4 Rearth) peaks around stars with 50% the mass of the Sun and decreases for smaller stars, citing TRAPPIST-1 and Teegarden's Star as rare systems. We propose 20-second and 2-minute cadence observations for a magnitude-limited sample of stars (Tmag < 13) with masses between 10%-30% the mass of the Sun, which will mitigate issues with pointing jitter in FFIs. We discuss that higher cadence observations of the brightest very-low-mass stars will add an additional 3-6 planets in Cycle 9, doubling the yield expected from FFI frames. This magnitude-limited, systematically constructed sample will provide stronger constraints on the occurrence rate of planets among the lowest-mass stars.
-
 
 # Sector 108 targets observed (2 min: 72, 20 s: 3)
 289730802,36.4621,-14.5431,12.52,G09004;20SECONDTARGET
@@ -176,3 +166,6 @@ Summary: Recent pebble accretion models have estimated that the occurrence of Ea
 46271787,82.9663,-16.1953,12.49,G09004
 46530889,84.5208,-14.637,12.43,G09004
 94988963,81.9468,-15.5674,12.87,G09004
+
+# Sector 112 targets observed (2 min: 1, 20 s: 0)
+13628994,133.1507,-6.7409,12.87,G09004

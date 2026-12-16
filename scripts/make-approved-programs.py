@@ -22,47 +22,43 @@ for fname in tqdm(fnames):
     data = {attr:re.search(rf'{attr}:\s*(.*?)\n', txt).group(1).strip() for attr in attrs}
     data['PI'], data['Institute'] = data['PI'].split(' - ')
     data['Proposal ID'] = fname.split('/')[-1][:-4]
-    if data['Type'] == 'N/A':
-        data['Type'] = 'Small'
-    data['Type'] = data['Type'].capitalize()
-    cycle = fname.split('/')[-2][5:]
-    data['Cycle'] = f"Cycle {cycle}"
     if data['Proposal ID'] in approved_programs:
-        selected = 'True'
-    else:
-        selected = 'False'
-    data['Summary'] = data['Summary'].replace('<','&lt')
-    data['Summary'] = data['Summary'].replace('>','&gt')
-    htmlstrs.append(f"""
-    <tr>
-        <th scope="row">{data['Proposal ID']}</th>
-        <td>{data['PI']}</td>
-        <td>
-            <div class="accordion accordion-flush" id="accordion{data['Proposal ID']}">
-                <div class="accordion-item">
-                    <h2 class="accordion-header" id="flush-heading{data['Proposal ID']}">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#flush-collapse{data['Proposal ID']}" aria-expanded="false" aria-controls="flush-collapse{data['Proposal ID']}">
-                        {data['Title']}
-                    </button>
-                    </h2>
-                    <div id="flush-collapse{data['Proposal ID']}" class="accordion-collapse collapse" aria-labelledby="flush-heading{data['Proposal ID']}"
-                    data-bs-parent="#accordion{data['Proposal ID']}">
-                    <div class="accordion-body">
-                    <a href="{PROPOSALS_URL}{fname.split('/')[-2]}/{data['Proposal ID']}.txt"target="_blank">{data['Proposal ID']} Targets </a>
-                    <br></br>
-                    {data['Summary']}
-                    <br></br>
-                    </div>
+        if data['Type'] == 'N/A':
+            data['Type'] = 'Small'
+        data['Type'] = data['Type'].capitalize()
+        cycle = fname.split('/')[-2][5:]
+        data['Cycle'] = f"Cycle {cycle}"
+        data['Summary'] = data['Summary'].replace('<','&lt')
+        data['Summary'] = data['Summary'].replace('>','&gt')
+        htmlstrs.append(f"""
+        <tr>
+            <th scope="row">{data['Proposal ID']}</th>
+            <td>{data['PI']}</td>
+            <td>
+                <div class="accordion accordion-flush" id="accordion{data['Proposal ID']}">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="flush-heading{data['Proposal ID']}">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#flush-collapse{data['Proposal ID']}" aria-expanded="false" aria-controls="flush-collapse{data['Proposal ID']}">
+                            {data['Title']}
+                        </button>
+                        </h2>
+                        <div id="flush-collapse{data['Proposal ID']}" class="accordion-collapse collapse" aria-labelledby="flush-heading{data['Proposal ID']}"
+                        data-bs-parent="#accordion{data['Proposal ID']}">
+                        <div class="accordion-body">
+                        <a href="{PROPOSALS_URL}{fname.split('/')[-2]}/{data['Proposal ID']}.txt"target="_blank">{data['Proposal ID']} Targets </a>
+                        <br></br>
+                        {data['Summary']}
+                        <br></br>
+                        </div>
+                        </div>
                     </div>
                 </div>
-            </div>
-        </td>
-        <td>{data['Cycle']}</td>
-        <td>{data['Type']}</td>
-        <td>{selected}</td>
-    </tr>
-    """)
+            </td>
+            <td>{data['Cycle']}</td>
+            <td>{data['Type']}</td>
+        </tr>
+        """)
 
 rows = '\n'.join(htmlstrs)
 
@@ -75,7 +71,6 @@ htmlstr = f"""<table data-toggle="table" data-pagination="true" data-search="tru
             <th data-field="title" scope="col">Title</th>
             <th data-sortable="true" data-field="cycle" scope="col">Cycle</th>
             <th data-sortable="true" data-field="type" scope="col">Type</th>
-            <th data-sortable="true" data-field="selected" scope="col">Selected</th>
         </tr>
     </thead>
     <tbody>

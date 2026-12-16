@@ -1,13 +1,3 @@
-# TESS Program G09142
-
-Title: Hunting For Transit Orbital Variations With TESS
-
-PI: Turner, Jake - Cornell University
-
-Type: LARGE
-
-Summary: Transit timing variations (TTVs) of exoplanets may indicate a decaying planetary orbit or additional unseen bodies in the system, and TESS is an ideal observatory to search for TTVs. Measurements of orbital decay will help us understand the evolution of the hot Jupiter population but only one hot Jupiter is observed to have a decaying orbit. We propose to search for TTVs in all known hot Jupiter and multi-planet systems observable by TESS in Cycle 9 in high-cadence mode. We will also use TESS to update the ephemerides of all planets and planetary candidates. These observations will greatly inform theoretical models of orbital decay, provide constraints on the evolution of multi-planet systems, and yield updated ephemerides to aid in follow-up atmospheric observations.
-
 
 # Sector 108 targets observed (2 min: 15, 20 s: 15)
 166806344,58.264,-30.8047,13.74,G09142;20SECONDTARGET
@@ -64,3 +54,18 @@ Summary: Transit timing variations (TTVs) of exoplanets may indicate a decaying 
 218795833,124.6066,-19.6627,14.44,G09142;G09031;20SECONDTARGET
 178709444,166.074,-47.8216,13.66,G09142;G09031;G09123
 272212970,180.2088,-46.1364,13.17,G09058;G09142;20SECONDTARGET
+
+# Sector 112 targets observed (2 min: 13, 20 s: 11)
+348755728,134.0893,-12.9306,13.35,G09142;G09031;G09123
+19684256,140.0875,-31.2691,13.18,G09058;G09142;20SECONDTARGET
+11561667,149.8236,-27.3928,14.92,G09142;G09031;20SECONDTARGET
+218795833,124.6066,-19.6627,14.44,G09142;G09031;20SECONDTARGET
+178709444,166.074,-47.8216,13.66,G09142;G09031;G09123
+272212970,180.2088,-46.1364,13.17,G09058;G09142;20SECONDTARGET
+390001646,160.0597,-62.4555,14.55,G09142;20SECONDTARGET
+465144510,162.6441,-61.9572,15.96,G09142;20SECONDTARGET
+465390152,163.3241,-61.4057,15.81,G09142;20SECONDTARGET
+466840711,166.9798,-61.1462,14.15,G09142;20SECONDTARGET
+466884459,167.3279,-61.0953,16.1,G09142;20SECONDTARGET
+915110182,163.1009,-61.4468,14.7,G09142;G09031;20SECONDTARGET
+341694238,203.6086,-66.5812,16.3,G09142;20SECONDTARGET

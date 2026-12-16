@@ -1,13 +1,3 @@
-# TESS Program G09117
-
-Title: Calibrating Asteroseismic Scaling Relations With Totally Eclipsing Binaries From TESS And Gaia
-
-PI: Wrona, Marcin - Villanova University
-
-Type: SMALL
-
-Summary: Asteroseismic scaling relations allow the determination of stellar masses and radii from solar-like oscillations (SLOs), yet their accuracy remains debated due to poorly constrained correction factors. The most rigorous calibration requires benchmark stars with fundamental parameters independently derived from binary dynamics. Currently, only about a dozen such double-lined, totally eclipsing binaries (EBs) with detected SLOs are known. We propose high-cadence TESS observations of 44 totally eclipsing EBs identified through multi-stage filtering as likely SLO hosts. Combined with epoch radial velocities from the upcoming Gaia DR4, TESS photometry will yield precise dynamical masses and radii for direct comparison with asteroseismic estimates, significantly expanding the benchmark sample.
-
 
 # Sector 108 targets observed (2 min: 6, 20 s: 0)
 407686084,96.7094,-23.2516,8.72,G09117
@@ -59,3 +49,22 @@ Summary: Asteroseismic scaling relations allow the determination of stellar mass
 451413362,171.4483,-59.5938,11.31,G09117
 459579798,162.9096,-54.7449,11.92,G09117
 151916923,168.6639,-41.6269,11.46,G09117
+
+# Sector 112 targets observed (2 min: 17, 20 s: 0)
+141019807,116.7898,-18.1033,12.27,G09117
+259157383,113.5409,-13.0641,11.55,G09117
+36570349,119.2265,-9.2694,10.34,G09117
+422068181,122.436,-12.7638,11.98,G09117
+452924822,121.508,3.3333,11.62,G09117
+6863198,113.2664,-10.8777,12.38,G09117
+11076396,122.2742,-21.8242,11.48,G09117
+1563155,132.0298,-27.8015,10.44,G09117
+358370574,147.7958,-56.0489,12.19,G09117
+459579798,162.9096,-54.7449,11.92,G09117
+151916923,168.6639,-41.6269,11.46,G09117
+305126369,165.697,-56.1397,11.14,G09117
+306743283,166.9161,-55.1558,12.31,G09117
+306801531,179.5164,-63.9345,12.17,G09117
+450118380,168.2281,-54.2981,11.44,G09117
+451413362,171.4483,-59.5938,11.31,G09117
+328764526,211.1061,-65.4018,9.72,G09117

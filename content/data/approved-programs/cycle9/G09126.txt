@@ -1,13 +1,3 @@
-# TESS Program G09126
-
-Title: TESS Cycle 9 Monitoring Of Young And Resonant Planetary Systems
-
-PI: Dai, Fei - University Of Hawaii (Manoa)
-
-Type: SMALL
-
-Summary: We propose a Cycle 9 program to monitor ~85 planetary systems that can directly test the Break-the-Chains model of close-in planet formation. Our sample includes ~8 confirmed systems younger than 100 Myr, ~17 systems younger than 1 Gyr, and ~60 additional TTV systems that are likely young. Recent work suggests that young planetary systems are preferentially found near mean-motion resonances, but this picture is still based on only a small number of confirmed young systems. Cycle 9's longer coverage improves sensitivity to missed outer companions and extends the timing baseline for Kepler/K2 systems by up to a decade. We will search for additional transiting planets, identify resonant chains, constrain masses, orbital architectures, and ephemerides especially for the JWST targets
-
 
 # Sector 108 targets observed (2 min: 6, 20 s: 6)
 179034327,64.1839,-26.7668,9.06,G09031;G09123;G09126;20SECONDTARGET
@@ -39,4 +29,12 @@ Summary: We propose a Cycle 9 program to monitor ~85 planetary systems that can 
 141141249,129.0801,-46.3655,14.24,G09126
 102840239,155.872,-43.8349,9.36,G09031;G09123;G09126;G09180;20SECONDTARGET
 445903569,147.1745,-51.7566,10.24,G09058;G09114;G09126;20SECONDTARGET
+452006073,173.279,-56.5034,11.87,G09123;G09126;20SECONDTARGET
+
+# Sector 112 targets observed (2 min: 6, 20 s: 6)
+101011575,129.6881,-13.2564,8.59,G09031;G09123;G09126;20SECONDTARGET
+118339710,129.572,-23.5502,10.35,G09034;G09126;20SECONDTARGET
+102840239,155.872,-43.8349,9.36,G09031;G09123;G09126;G09180;20SECONDTARGET
+445903569,147.1745,-51.7566,10.24,G09058;G09114;G09126;20SECONDTARGET
+260647166,186.5737,-51.3632,8.65,G09123;G09126;20SECONDTARGET
 452006073,173.279,-56.5034,11.87,G09123;G09126;20SECONDTARGET
