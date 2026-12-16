@@ -77,6 +77,7 @@ The spacecraft and individual camera pointing positions are [available from MIT]
       </h2>
       <div id="collapseSec10" class="accordion-collapse collapse" aria-labelledby="headingSec10" data-bs-parent="#accordionPointings" style="">
         <div class="accordion-body">
+        	<img alt="TESS Cycle 10 pointings" src="images/cycle-plots/TESS_C10.png" class="d-block mx-auto mb-5"style="max-width:70%;">
           <table class="table table-striped table-hover" style="font-size: 0.77em;">
             <thead>
               <tr>
@@ -275,6 +276,7 @@ The spacecraft and individual camera pointing positions are [available from MIT]
       </h2>
       <div id="collapseSec9" class="accordion-collapse collapse show" aria-labelledby="headingSec9" data-bs-parent="#accordionPointings" style="">
         <div class="accordion-body">
+        	<img alt="TESS Cycle 9 pointings" src="images/cycle-plots/TESS_C9.png" class="d-block mx-auto mb-5"style="max-width:70%;">
           <table class="table table-striped table-hover" style="font-size: 0.77em;">
             <thead>
               <tr>
@@ -486,6 +488,7 @@ The spacecraft and individual camera pointing positions are [available from MIT]
       </h2>
       <div id="collapseSec8" class="accordion-collapse collapse" aria-labelledby="headingSec8" data-bs-parent="#accordionPointings" style="">
         <div class="accordion-body">
+        	<img alt="TESS Cycle 8 pointings" src="images/cycle-plots/TESS_C8.png" class="d-block mx-auto mb-5"style="max-width:70%;">
           <table class="table table-striped table-hover" style="font-size: 0.77em;">
             <thead>
               <tr>
@@ -676,6 +679,7 @@ The spacecraft and individual camera pointing positions are [available from MIT]
       </h2>
       <div id="collapseSec7" class="accordion-collapse collapse" aria-labelledby="headingSec7" data-bs-parent="#accordionPointings" style="">
         <div class="accordion-body">
+        	<img alt="TESS Cycle 7 pointings" src="images/cycle-plots/TESS_C7.png" class="d-block mx-auto mb-5"style="max-width:70%;">
           <table class="table table-striped table-hover" style="font-size: 0.77em;">
             <thead>
               <tr>
@@ -849,6 +853,7 @@ The spacecraft and individual camera pointing positions are [available from MIT]
       </h2>
       <div id="collapseSec6" class="accordion-collapse collapse" aria-labelledby="headingSec6" data-bs-parent="#accordionPointings" style="">
         <div class="accordion-body">
+        	<img alt="TESS Cycle 6 pointings" src="images/cycle-plots/TESS_C6.png" class="d-block mx-auto mb-5"style="max-width:70%;">
           <table class="table table-striped table-hover" style="font-size: 0.77em;">
             <thead>
               <tr>
@@ -1036,6 +1041,7 @@ The spacecraft and individual camera pointing positions are [available from MIT]
     </h2>
     <div id="collapseSec5" class="accordion-collapse collapse" aria-labelledby="headingSec5" data-bs-parent="#accordionPointings" style="">
       <div class="accordion-body">
+      	<img alt="TESS Cycle 5 pointings" src="images/cycle-plots/TESS_C5.png" class="d-block mx-auto mb-5"style="max-width:70%;">
         <table class="table table-striped table-hover" style="font-size: 0.77em;">
           <thead>
             <tr>
@@ -1221,6 +1227,7 @@ The spacecraft and individual camera pointing positions are [available from MIT]
     </h2>
     <div id="collapseSec4" class="accordion-collapse collapse" aria-labelledby="headingSec4" data-bs-parent="#accordionPointings" style="">
       <div class="accordion-body">
+      	<img alt="TESS Cycle 4 pointings" src="images/cycle-plots/TESS_C4.png" class="d-block mx-auto mb-5"style="max-width:70%;">
         <table class="table table-striped table-hover" style="font-size: 0.77em;">
           <thead>
             <tr>
@@ -1428,6 +1435,7 @@ The spacecraft and individual camera pointing positions are [available from MIT]
     </h2>
     <div id="collapseSec3" class="accordion-collapse collapse" aria-labelledby="headingSec3" data-bs-parent="#accordionPointings" style="">
       <div class="accordion-body">
+      	<img alt="TESS Cycle 3 pointings" src="images/cycle-plots/TESS_C3.png" class="d-block mx-auto mb-5"style="max-width:70%;">
         <table class="table table-striped table-hover" style="font-size: 0.77em;">
           <thead>
             <tr>
@@ -1603,6 +1611,7 @@ The spacecraft and individual camera pointing positions are [available from MIT]
     </h2>
     <div id="collapseSec2" class="accordion-collapse collapse" aria-labelledby="headingSec2" data-bs-parent="#accordionPointings" style="">
       <div class="accordion-body">
+      	<img alt="TESS Cycle 2 pointings" src="images/cycle-plots/TESS_C2.png" class="d-block mx-auto mb-5"style="max-width:70%;">
       <table class="table table-striped table-hover" style="font-size: 0.77em;">
         <thead>
           <tr>
@@ -1780,6 +1789,7 @@ The spacecraft and individual camera pointing positions are [available from MIT]
     </h2>
     <div id="collapseSec1" class="accordion-collapse collapse" aria-labelledby="headingSec1" data-bs-parent="#accordionPointings" style="">
       <div class="accordion-body">
+      	<img alt="TESS Cycle 1 pointings" src="images/cycle-plots/TESS_C1.png" class="d-block mx-auto mb-5"style="max-width:70%;">
         <table class="table table-striped table-hover" style="font-size: 0.77em;">
           <thead>
             <tr>
