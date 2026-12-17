@@ -71,6 +71,210 @@ Davidge, T. J.
 Choksi, Nick, Lithwick, Yoram, Chiang, Eugene, et al.    
 2026, refereed ([2026MNRAS.553g1884C](http://adsabs.harvard.edu/abs/2026MNRAS.553g1884C))  
 
+17. [CONSPICUOUS GAS, CRYPTIC DUST: SPECTROSCOPY AND CHROMATICITY OF COMPLEX PERIODIC VARIABLES](http://adsabs.harvard.edu/abs/2026ApJ..1013...30B)  
+Bouma, Luke G., Pérez Paolino, Facundo, Hillenbrand, Lynne A., et al.    
+2026, refereed ([2026ApJ..1013...30B](http://adsabs.harvard.edu/abs/2026ApJ..1013...30B))  
+
+18. [ANCHORING THE CHROMOSPHERIC ACTIVITY-ROTATION RELATION: A STUDY OF THE PLEIADES AND GROUP X](http://adsabs.harvard.edu/abs/2026ApJ..1012..270N)  
+Núñez, Alejandro, Agüeros, Marcel A., Curtis, Jason L., et al.    
+2026, refereed ([2026ApJ..1012..270N](http://adsabs.harvard.edu/abs/2026ApJ..1012..270N))  
+
+19. [AN ALL-SKY CATALOGUE OF BE TRANSITION STARS FROM WISE AND GAIA](http://adsabs.harvard.edu/abs/2026MNRAS.553g2077J)  
+Jia, Qi, Jian, Mingjie, Li, Gang, et al.    
+2026, refereed ([2026MNRAS.553g2077J](http://adsabs.harvard.edu/abs/2026MNRAS.553g2077J))  
+
+20. [IDENTIFYING A LARGE ASTEROSEISMIC SAMPLE OF NEW SLOWLY PULSATING B STARS FROM GAIA DATA RELEASE 4 AND TESS](http://adsabs.harvard.edu/abs/2026arXiv261204329D)  
+De Smedt, S., Vanrespaille, M., Aerts, C., et al.    
+2026, not refereed ([2026arXiv261204329D](http://adsabs.harvard.edu/abs/2026arXiv261204329D))  
+
+21. [EVIDENCE FOR LP 890-9 D VIA TRANSIT TIMING VARIATIONS](http://adsabs.harvard.edu/abs/2026ApJ..1012L..45S)  
+Stevenson, Kevin B., Fu, Guangwei, Sotzen, Kristin S., et al.    
+2026, refereed ([2026ApJ..1012L..45S](http://adsabs.harvard.edu/abs/2026ApJ..1012L..45S))  
+
+22. [TO BE OR NOT TO BE A PLANET: MULTI-WAVELENGTH VERIFICATION OF DEEP DESERT NEPTUNES](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2187L)  
+Lockley, Isobel S., Armstrong, David J., Cui, Kaiming, et al.    
+2026, refereed ([2026MNRAS.tmp.2187L](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2187L))  
+
+23. [A SELF-LENSING WHITE DWARF IN A GAIA ASTROMETRIC BINARY](http://adsabs.harvard.edu/abs/2026arXiv261219298R)  
+Rowan, D. M.    
+2026, not refereed ([2026arXiv261219298R](http://adsabs.harvard.edu/abs/2026arXiv261219298R))  
+
+24. [TESS MISSION UPDATE. I. SCIENCE OVERVIEW](http://adsabs.harvard.edu/abs/2026arXiv261219254R)  
+Ricker, George R., Winn, Joshua N., Vanderspek, Roland, et al.    
+2026, not refereed ([2026arXiv261219254R](http://adsabs.harvard.edu/abs/2026arXiv261219254R))  
+
+25. [TESS REVEALS THE SCALING BETWEEN PLANET SIZE AND STELLAR MASS AT THE EXTREMES OF THE MAIN SEQUENCE](http://adsabs.harvard.edu/abs/2026arXiv261213843C)  
+Clarice Yaptangco, Dana, Mulders, Gijs, Parashivamurthy, Harshitha    
+2026, not refereed ([2026arXiv261213843C](http://adsabs.harvard.edu/abs/2026arXiv261213843C))  
+
+26. [COMPARING MODE EXCITATION PREDICTIONS WITH OBSERVED DISTRIBUTIONS OF $Β$ CEP AND SPB PULSATIONS FROM GAIA DATA RELEASE 4](http://adsabs.harvard.edu/abs/2026arXiv261213050V)  
+Vandersnickt, Jelle, De Ridder, Joris, Fellay, Loïc, et al.    
+2026, not refereed ([2026arXiv261213050V](http://adsabs.harvard.edu/abs/2026arXiv261213050V))  
+
+27. [INVESTIGATING POTENTIAL RELATIONSHIPS BETWEEN MASS TRANSFER INDICATORS AND Δ SCUTI PULSATIONS IN OEA SYSTEMS](http://adsabs.harvard.edu/abs/2026PASJ...78.2253C)  
+Çelik, Eda, Kahraman Aliçavuș, Filiz    
+2026, refereed ([2026PASJ...78.2253C](http://adsabs.harvard.edu/abs/2026PASJ...78.2253C))  
+
+28. [VARIABILITY OF SOUTHERN BLUE SUPERGIANTS WITH TESS](http://adsabs.harvard.edu/abs/2026arXiv261212250K)  
+Kourniotis, Michalis, Cidale, Lydia S., Kraus, Michaela, et al.    
+2026, not refereed ([2026arXiv261212250K](http://adsabs.harvard.edu/abs/2026arXiv261212250K))  
+
+29. [PHOTOMETRIC ANALYSIS OF HIGH-INCLINATION SHORT-PERIOD CONTACT BINARIES TOWARD THE LMC](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2188P)  
+Panchal, Alaxender, Li, Kai    
+2026, refereed ([2026MNRAS.tmp.2188P](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2188P))  
+
+30. [GAIA DATA RELEASE 4: NEW TRANSITING PLANET CANDIDATES AND GAIA'S VIEW OF KNOWN EXOPLANETS](http://adsabs.harvard.edu/abs/2026arXiv261203385B)  
+Binnenfeld, Avraham, Zucker, Shay, Mazeh, Tsevi, et al.    
+2026, not refereed ([2026arXiv261203385B](http://adsabs.harvard.edu/abs/2026arXiv261203385B))  
+
+31. [LARGE-SAMPLE STATISTICS OF FLARES IN ECLIPSING BINARIES BASED ON TESS AND GAIA DATA](http://adsabs.harvard.edu/abs/2026arXiv261201822C)  
+Chen, Yu-Fei, Qian, Sheng-Bang, Zhu, Li-Ying, et al.    
+2026, not refereed ([2026arXiv261201822C](http://adsabs.harvard.edu/abs/2026arXiv261201822C))  
+
+32. [TIME-RESOLVED CONNECTION BETWEEN STARSPOTS AND FLARES IN NEARBY YOUNG SOLAR-TYPE STARS OBSERVED BY TESS](http://adsabs.harvard.edu/abs/2026PASJ...78.2009H)  
+Hitotsuyanagi, Daijiro, Yamada, Hiroto, Yamashiki, Daisuke, et al.    
+2026, refereed ([2026PASJ...78.2009H](http://adsabs.harvard.edu/abs/2026PASJ...78.2009H))  
+
+33. [THE BRIGHTEST SELF-LENSING BINARIES IDENTIFIED WITH GAIA DR4 AND TESS](http://adsabs.harvard.edu/abs/2026arXiv261216695K)  
+Kawahara, Hajime, Tokuno, Takato, Masuda, Kento, et al.    
+2026, not refereed ([2026arXiv261216695K](http://adsabs.harvard.edu/abs/2026arXiv261216695K))  
+
+34. [SPECTROSCOPY OF TESS-SELECTED HOT VARIABLE STARS](http://adsabs.harvard.edu/abs/2026arXiv261211861W)  
+Worters, H. L., Kilkenny, D., Németh, P., et al.    
+2026, not refereed ([2026arXiv261211861W](http://adsabs.harvard.edu/abs/2026arXiv261211861W))  
+
+35. [SYNTHETIC TRAINING SETS NO EASIER THAN THE SURVEY: DIFFICULTY-CALIBRATED TESS LIGHT CURVES FOR MACHINE LEARNING](http://adsabs.harvard.edu/abs/2026arXiv261204431L)  
+Lohia, Tejas, Mahabal, Ashish    
+2026, not refereed ([2026arXiv261204431L](http://adsabs.harvard.edu/abs/2026arXiv261204431L))  
+
+36. [HOT SPOT MANIFESTATION IN ECLIPSING DWARF NOVA Z CHAMAELEONTIS](http://adsabs.harvard.edu/abs/2026arXiv261212928K)  
+Kirpluk, B., Bąkowska, K.    
+2026, not refereed ([2026arXiv261212928K](http://adsabs.harvard.edu/abs/2026arXiv261212928K))  
+
+37. [TOWARDS A NEW MODEL OF THE COMPACT TRIPLE SYSTEM Λ TAURI: I. IMPROVED PERIODS AND PRELIMINARY ELEMENTS OF THE TRIPLE SYSTEM](http://adsabs.harvard.edu/abs/2026A&A...715A.467H)  
+Harmanec, P., Švrčková, J., Doležal, P., et al.    
+2026, refereed ([2026A&A...715A.467H](http://adsabs.harvard.edu/abs/2026A&A...715A.467H))  
+
+38. [REVERSING THE ROLES OF SIGNAL AND NOISE: MODELING NOISE IN ASTRONOMICAL IMAGES WITHOUT PAIRED DATA](http://adsabs.harvard.edu/abs/2026arXiv261210087T)  
+Tufto, Drew, Muthukrishna, Daniel    
+2026, not refereed ([2026arXiv261210087T](http://adsabs.harvard.edu/abs/2026arXiv261210087T))  
+
+39. [CM MICROSCOPII: AN ER UMA-TYPE DWARF NOVA WITH A PERMANENT-SUPERHUMPER STANDSTILL](http://adsabs.harvard.edu/abs/2026arXiv261212908T)  
+Tampo, Yusuke, Buckley, David A. H., Rawat, Nikita, et al.    
+2026, not refereed ([2026arXiv261212908T](http://adsabs.harvard.edu/abs/2026arXiv261212908T))  
+
+40. [OLD BUT FAST: RAPIDLY ROTATING M DWARFS IN WIDE BINARIES WITH A WHITE DWARF](http://adsabs.harvard.edu/abs/2026arXiv261212310M)  
+Mahadevan, Rekha, Martin, David V., Kuss, Viviane, et al.    
+2026, not refereed ([2026arXiv261212310M](http://adsabs.harvard.edu/abs/2026arXiv261212310M))  
+
+41. [FIRST AND COMPREHENSIVE STUDY OF V0757 PUPPIS: Γ -DORADUS PULSATOR IN DETACHED ECLIPSING BINARY](http://adsabs.harvard.edu/abs/2026PASJ...78.2219B)  
+Budi, B. Danang S., Randolph, Bryant, Akilah, Rafa N., et al.    
+2026, refereed ([2026PASJ...78.2219B](http://adsabs.harvard.edu/abs/2026PASJ...78.2219B))  
+
+42. [THE HOT NEPTUNE INITIATIVE (HONEI) V: THREE HOT NEPTUNE SYSTEMS WITH IMAGED STELLAR COMPANIONS](http://adsabs.harvard.edu/abs/2026arXiv261213831L)  
+Lubin, Jack, Vissapragada, Shreyas, Yee, Samuel W., et al.    
+2026, not refereed ([2026arXiv261213831L](http://adsabs.harvard.edu/abs/2026arXiv261213831L))  
+
+43. [ASTEROSEISMOLOGY AND SPECTROPOLARIMETRY OF 61 VIRGINIS: IMPROVED AGE CONSTRAINT AND EVIDENCE FOR WEAKENED MAGNETIC BRAKING](http://adsabs.harvard.edu/abs/2026arXiv261201485S)  
+Santos, A. R. G., Metcalfe, T. S., Kochukhov, O., et al.    
+2026, not refereed ([2026arXiv261201485S](http://adsabs.harvard.edu/abs/2026arXiv261201485S))  
+
+44. [PHOTOMETRIC AND ORBITAL STABILITY ANALYSIS OF TWO RED NOVA PROGENITORS AND ONE EXTREME LOW-MASS-RATIO CONTACT BINARY](http://adsabs.harvard.edu/abs/2026arXiv261210356W)  
+Wadhwa, Surjit S., Filipovic, Miroslav D., Tothill, Nicholas F. H., et al.    
+2026, not refereed ([2026arXiv261210356W](http://adsabs.harvard.edu/abs/2026arXiv261210356W))  
+
+45. [SIMULTANEOUS PHOTOMETRIC, SPECTROSCOPIC, AND FAST RADIO OBSERVATIONS OF AD LEO](http://adsabs.harvard.edu/abs/2026A&A...715A.477S)  
+Su, Tianhao, Zhang, Liyun, Pi, Qingfeng, et al.    
+2026, refereed ([2026A&A...715A.477S](http://adsabs.harvard.edu/abs/2026A&A...715A.477S))  
+
+46. [INDEPENDENT DETECTION AND GAIA DR4 STATISTICAL VALIDATION OF TIC~9066956~B (TIC~9066956.01): AN ULTRA-SHORT-PERIOD SUB-NEPTUNE IN THE HOT NEPTUNIAN DESERT ORBITING AN ISOLATED M3.5V DWARF](http://adsabs.harvard.edu/abs/2026arXiv261210001V)  
+Velardo, Federico, Conzo, Giuseppe    
+2026, not refereed ([2026arXiv261210001V](http://adsabs.harvard.edu/abs/2026arXiv261210001V))  
+
+47. [RECOVERING THE MISSING $Γ$ DORADUS STARS IN $\TEXTIT{GAIA}$ DATA RELEASE 4](http://adsabs.harvard.edu/abs/2026arXiv261211414H)  
+Huijse, P., Kliapets, M., De Ridder, J., et al.    
+2026, not refereed ([2026arXiv261211414H](http://adsabs.harvard.edu/abs/2026arXiv261211414H))  
+
+48. [TRANSIT TIMING VARIATIONS AND A FOURTH SUB-NEPTUNE IN THE NEAR-RESONANT SYSTEM TOI-125](http://adsabs.harvard.edu/abs/2026arXiv261202068N)  
+Naponiello, L., Leonardi, P., Pichierri, G., et al.    
+2026, not refereed ([2026arXiv261202068N](http://adsabs.harvard.edu/abs/2026arXiv261202068N))  
+
+49. [STARSPOTS ON ECLIPSING GIANT STARS: II. TESS CONTINUOUS VIEWING ZONE GIANT V521 DRA](http://adsabs.harvard.edu/abs/2026A&A...716A..62H)  
+Haris, A., Seli, B., Oláh, K., et al.    
+2026, refereed ([2026A&A...716A..62H](http://adsabs.harvard.edu/abs/2026A&A...716A..62H))  
+
+50. [A GAIA DR4 CATALOGUE OF CANDIDATE OB + BLACK HOLE BINARIES](http://adsabs.harvard.edu/abs/2026arXiv261210109J)  
+Janssens, S., Sana, H., Vrancken, J., et al.    
+2026, not refereed ([2026arXiv261210109J](http://adsabs.harvard.edu/abs/2026arXiv261210109J))  
+
+51. [MESS-LAMOST. II. CONTACT BINARIES IN THE FLUX-RATIO--MASS-RATIO PLANE](http://adsabs.harvard.edu/abs/2026arXiv261217038N)  
+Nachmani, Gil, Mazeh, Tsevi, Faigler, Simchon    
+2026, not refereed ([2026arXiv261217038N](http://adsabs.harvard.edu/abs/2026arXiv261217038N))  
+
+52. [THE EVOLUTION OF PHOTOMETRIC VARIABILITY OF PRE-MAIN AND MAIN SEQUENCE STARS WITH GAIA DR3](http://adsabs.harvard.edu/abs/2026arXiv261201006Z)  
+Zhao, Chenghui, Herczeg, Gregory J., Matt, Sean P., et al.    
+2026, not refereed ([2026arXiv261201006Z](http://adsabs.harvard.edu/abs/2026arXiv261201006Z))  
+
+53. [A NEWFOUND HIERARCHICAL TRIPLE AS A LABORATORY FOR LITHIUM PRESERVATION IN THE LITHIUM DIP](http://adsabs.harvard.edu/abs/2026arXiv261211896W)  
+Winkler, Aleksandra, Manea, Catherine, Zasowski, Gail, et al.    
+2026, not refereed ([2026arXiv261211896W](http://adsabs.harvard.edu/abs/2026arXiv261211896W))  
+
+54. [GAIA DATA RELEASE 4: A GALACTIC CENSUS OF STELLAR MAGNETIC ACTIVITY](http://adsabs.harvard.edu/abs/2026arXiv261202744D)  
+Distefano, E., Lanzafame, A. C., Lanza, A. F., et al.    
+2026, not refereed ([2026arXiv261202744D](http://adsabs.harvard.edu/abs/2026arXiv261202744D))  
+
+55. [EIGHT NEW TRIPLY ECLIPSING TRIPLE STAR SYSTEMS](http://adsabs.harvard.edu/abs/2026A&A...716A..23B)  
+Borkovits, T., Rappaport, S. A., Torres, G., et al.    
+2026, refereed ([2026A&A...716A..23B](http://adsabs.harvard.edu/abs/2026A&A...716A..23B))  
+
+56. [GAIA DATA RELEASE 4: THE EXOPLANET CANDIDATE CATALOGUE](http://adsabs.harvard.edu/abs/2026arXiv261215775G)  
+Gaia Collaboration, Sozzetti, A., Pinamonti, M., et al.    
+2026, not refereed ([2026arXiv261215775G](http://adsabs.harvard.edu/abs/2026arXiv261215775G))  
+
+57. [ENSEMBLE PULSATIONAL CHARACTERISTICS OF ECLIPSING BINARIES CONTAINING Β CEP STARS OBSERVED BY THE TESS MISSION](http://adsabs.harvard.edu/abs/2026A&A...716A..12E)  
+Eze, C. I., Handler, G., Vanrespaille, M., et al.    
+2026, refereed ([2026A&A...716A..12E](http://adsabs.harvard.edu/abs/2026A&A...716A..12E))  
+
+58. [THE DISINTEGRATING PLANET BD+05 4868 A B: CONSTRAINTS ON PLANETARY MASS, COMPANIONS, ESCAPING GAS, AND STELLAR OBLIQUITY](http://adsabs.harvard.edu/abs/2026arXiv261217542O)  
+Oberg, Tait W., Espinoza-Retamal, Juan I., Hon, Marc, et al.    
+2026, not refereed ([2026arXiv261217542O](http://adsabs.harvard.edu/abs/2026arXiv261217542O))  
+
+59. [A 17 YR DIMMING OF THE SUN-LIKE STAR YZ CEPHEI IN A CENTURY OF HARVARD PHOTOGRAPHIC PLATES](http://adsabs.harvard.edu/abs/2026arXiv261210405L)  
+Liu, Brian    
+2026, not refereed ([2026arXiv261210405L](http://adsabs.harvard.edu/abs/2026arXiv261210405L))  
+
+60. [AN EXCESS OF GAIA GIANT PLANETS IN SYSTEMS OF SMALL INNER PLANETS](http://adsabs.harvard.edu/abs/2026arXiv261215481L)  
+Lammers, Caleb, Espinoza-Retamal, Juan I., Winn, Joshua N.    
+2026, not refereed ([2026arXiv261215481L](http://adsabs.harvard.edu/abs/2026arXiv261215481L))  
+
+61. [A STAR DISGUISED AS A PLANET: GAIA DR4 WEIGHS THE JUPITER-SIZED TRANSITING COMPANION OF THE TRIPLE TIC 317801367](http://adsabs.harvard.edu/abs/2026arXiv261218653T)  
+Tuğsat, Arda    
+2026, not refereed ([2026arXiv261218653T](http://adsabs.harvard.edu/abs/2026arXiv261218653T))  
+
+62. [X-RAY AND OPTICAL VARIABILITY OF THE MAGNETIC CATACLYSMIC VARIABLE LSQ J172554.8-643839](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2183C)  
+Çamurdan, Dicle Zengin, Ok, Samet, Yardimci, Melis    
+2026, refereed ([2026MNRAS.tmp.2183C](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2183C))  
+
+63. [A TRANSFORMER FOR WIDE-FIELD STAR IDENTIFICATION AND ASTROMETRIC INITIALIZATION](http://adsabs.harvard.edu/abs/2026arXiv261214579L)  
+Li, Zhenye, Wang, Cunshi, Liu, Tongyu, et al.    
+2026, not refereed ([2026arXiv261214579L](http://adsabs.harvard.edu/abs/2026arXiv261214579L))  
+
+64. [AN IMAGING BENCHMARK FOR GAIA DR4 RECOVERY OF CLOSE STELLAR COMPANIONS](http://adsabs.harvard.edu/abs/2026arXiv261217811Z)  
+Ziegler, Carl, Baranec, Christoph, Salama, Maïssa, et al.    
+2026, not refereed ([2026arXiv261217811Z](http://adsabs.harvard.edu/abs/2026arXiv261217811Z))  
+
+65. [LOW-MASS RECIPIENTS, NOT MASSIVE WHITE DWARFS, DRIVE DISK EXTRINSIC CARBON STARS](http://adsabs.harvard.edu/abs/2026arXiv261211312L)  
+Li, Yuyang, Wang, Cunshi    
+2026, not refereed ([2026arXiv261211312L](http://adsabs.harvard.edu/abs/2026arXiv261211312L))  
+
+66. [GAIA DATA RELEASE 4: SPECIFIC PROCESSING AND VALIDATION OF PRE-MAIN SEQUENCE OSCILLATORS](http://adsabs.harvard.edu/abs/2026arXiv261203994L)  
+Leccia, S., Ripepi, V., Marconi, M., et al.    
+2026, not refereed ([2026arXiv261203994L](http://adsabs.harvard.edu/abs/2026arXiv261203994L))  
+
+67. [SURVIVING THE SUPERNOVA THRESHOLD: A 50% EXPANSION OF RAPID NEAR-CHANDRASEKHAR MERGER REMNANTS FROM GAIA DR4](http://adsabs.harvard.edu/abs/2026arXiv261207689X)  
+Xiang, Tao, Guo, Jincheng, Li, Qiming, et al.    
+2026, not refereed ([2026arXiv261207689X](http://adsabs.harvard.edu/abs/2026arXiv261207689X))  
+
 
 2026-11
 -------

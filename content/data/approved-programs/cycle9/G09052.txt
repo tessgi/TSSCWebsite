@@ -1,13 +1,3 @@
-# TESS Program G09052
-
-Title: Understanding The Origin And Evolutionary Context Of Variability In Alpha Cygni Variables
-
-PI: Guzik, Joyce - Los Alamos National Laboratory
-
-Type: SMALL
-
-Summary: This project leverages TESS s photometry to observe 74 Alpha Cygni variables luminous B- and A-type supergiants exhibiting quasi-periodic or aperiodic low-amplitude brightness variations (0.01 0.1 mag) on timescales of days to weeks. Ground-based observations lack the cadence, precision, and continuity to characterize the variability and detect transient phenomena. Using TESS Cycle 9 observations, with some targets observable for up to 80 days in rolled sectors, we will quantify light curve properties and search for recurrent phenomena such as those reported in the prototype Deneb. We will use TESS data in conjunction with evolution and pulsation models to investigate causes of variability and inform interior properties and evolutionary state of these stars.
-
 
 # Sector 108 targets observed (2 min: 10, 20 s: 5)
 63198307,104.6565,-28.9722,2.48,G09052;20SECONDTARGET
@@ -73,3 +63,34 @@ Summary: This project leverages TESS s photometry to observe 74 Alpha Cygni vari
 459133606,161.8294,-57.3254,6.81,G09052
 459537285,162.9841,-58.4154,6.3,G09052
 459637433,163.1284,-57.2404,5.07,G09052;20SECONDTARGET
+
+# Sector 112 targets observed (2 min: 29, 20 s: 11)
+1084245,130.9265,-25.1197,12.29,G09052
+375353623,152.085,-43.1944,12.03,G09052
+432744185,146.7818,-49.8841,12.02,G09052
+457766442,158.1991,-58.6667,5.61,G09052;20SECONDTARGET
+457803940,158.3557,-58.1901,5.62,G09052;20SECONDTARGET
+458076250,158.9249,-58.1929,6.64,G09052
+458231448,159.3627,-58.7333,4.92,G09052;20SECONDTARGET
+458533793,160.221,-57.9356,5.61,G09052;20SECONDTARGET
+459133606,161.8294,-57.3254,6.81,G09052
+459637433,163.1284,-57.2404,5.07,G09052;20SECONDTARGET
+460279488,157.2051,-60.8947,7.32,G09052
+463076167,152.9929,-58.9552,7.71,G09052
+290678431,173.9263,-61.2879,6.04,G09052
+304894154,165.6925,-59.741,6.56,G09052
+306134993,179.1481,-63.2638,8.04,G09052
+317046099,172.313,-63.5539,4.83,G09052;20SECONDTARGET
+317937518,172.8126,-61.2785,5.68,G09052;20SECONDTARGET
+451959707,172.9532,-59.5156,4.56,G09052;20SECONDTARGET
+459537285,162.9841,-58.4154,6.3,G09052
+465046182,162.4915,-60.9092,12.15,G09052
+465384125,163.3128,-60.8148,7.34,G09052
+466911307,167.1416,-61.9472,4.91,G09052;20SECONDTARGET
+467058752,167.5345,-60.1523,11.95,G09052
+467274664,168.15,-60.3176,4.01,G09052;20SECONDTARGET
+314140016,202.2708,-63.7035,12.03,G09052
+325794885,187.3795,-66.8605,6.98,G09052
+436284921,193.4067,-60.3571,6.76,G09052
+443528451,199.5285,-63.6871,7.1,G09052
+243388629,205.0518,-47.4773,12.62,G09052;20SECONDTARGET

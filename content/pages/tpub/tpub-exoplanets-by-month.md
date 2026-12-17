@@ -31,6 +31,50 @@ Lastovka, Matthew, Barclay, Thomas, Wilson, Robert F., et al.
 Choksi, Nick, Lithwick, Yoram, Chiang, Eugene, et al.    
 2026, refereed ([2026MNRAS.553g1884C](http://adsabs.harvard.edu/abs/2026MNRAS.553g1884C))  
 
+7. [EVIDENCE FOR LP 890-9 D VIA TRANSIT TIMING VARIATIONS](http://adsabs.harvard.edu/abs/2026ApJ..1012L..45S)  
+Stevenson, Kevin B., Fu, Guangwei, Sotzen, Kristin S., et al.    
+2026, refereed ([2026ApJ..1012L..45S](http://adsabs.harvard.edu/abs/2026ApJ..1012L..45S))  
+
+8. [TO BE OR NOT TO BE A PLANET: MULTI-WAVELENGTH VERIFICATION OF DEEP DESERT NEPTUNES](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2187L)  
+Lockley, Isobel S., Armstrong, David J., Cui, Kaiming, et al.    
+2026, refereed ([2026MNRAS.tmp.2187L](http://adsabs.harvard.edu/abs/2026MNRAS.tmp.2187L))  
+
+9. [TESS REVEALS THE SCALING BETWEEN PLANET SIZE AND STELLAR MASS AT THE EXTREMES OF THE MAIN SEQUENCE](http://adsabs.harvard.edu/abs/2026arXiv261213843C)  
+Clarice Yaptangco, Dana, Mulders, Gijs, Parashivamurthy, Harshitha    
+2026, not refereed ([2026arXiv261213843C](http://adsabs.harvard.edu/abs/2026arXiv261213843C))  
+
+10. [GAIA DATA RELEASE 4: NEW TRANSITING PLANET CANDIDATES AND GAIA'S VIEW OF KNOWN EXOPLANETS](http://adsabs.harvard.edu/abs/2026arXiv261203385B)  
+Binnenfeld, Avraham, Zucker, Shay, Mazeh, Tsevi, et al.    
+2026, not refereed ([2026arXiv261203385B](http://adsabs.harvard.edu/abs/2026arXiv261203385B))  
+
+11. [THE HOT NEPTUNE INITIATIVE (HONEI) V: THREE HOT NEPTUNE SYSTEMS WITH IMAGED STELLAR COMPANIONS](http://adsabs.harvard.edu/abs/2026arXiv261213831L)  
+Lubin, Jack, Vissapragada, Shreyas, Yee, Samuel W., et al.    
+2026, not refereed ([2026arXiv261213831L](http://adsabs.harvard.edu/abs/2026arXiv261213831L))  
+
+12. [INDEPENDENT DETECTION AND GAIA DR4 STATISTICAL VALIDATION OF TIC~9066956~B (TIC~9066956.01): AN ULTRA-SHORT-PERIOD SUB-NEPTUNE IN THE HOT NEPTUNIAN DESERT ORBITING AN ISOLATED M3.5V DWARF](http://adsabs.harvard.edu/abs/2026arXiv261210001V)  
+Velardo, Federico, Conzo, Giuseppe    
+2026, not refereed ([2026arXiv261210001V](http://adsabs.harvard.edu/abs/2026arXiv261210001V))  
+
+13. [TRANSIT TIMING VARIATIONS AND A FOURTH SUB-NEPTUNE IN THE NEAR-RESONANT SYSTEM TOI-125](http://adsabs.harvard.edu/abs/2026arXiv261202068N)  
+Naponiello, L., Leonardi, P., Pichierri, G., et al.    
+2026, not refereed ([2026arXiv261202068N](http://adsabs.harvard.edu/abs/2026arXiv261202068N))  
+
+14. [GAIA DATA RELEASE 4: THE EXOPLANET CANDIDATE CATALOGUE](http://adsabs.harvard.edu/abs/2026arXiv261215775G)  
+Gaia Collaboration, Sozzetti, A., Pinamonti, M., et al.    
+2026, not refereed ([2026arXiv261215775G](http://adsabs.harvard.edu/abs/2026arXiv261215775G))  
+
+15. [THE DISINTEGRATING PLANET BD+05 4868 A B: CONSTRAINTS ON PLANETARY MASS, COMPANIONS, ESCAPING GAS, AND STELLAR OBLIQUITY](http://adsabs.harvard.edu/abs/2026arXiv261217542O)  
+Oberg, Tait W., Espinoza-Retamal, Juan I., Hon, Marc, et al.    
+2026, not refereed ([2026arXiv261217542O](http://adsabs.harvard.edu/abs/2026arXiv261217542O))  
+
+16. [AN EXCESS OF GAIA GIANT PLANETS IN SYSTEMS OF SMALL INNER PLANETS](http://adsabs.harvard.edu/abs/2026arXiv261215481L)  
+Lammers, Caleb, Espinoza-Retamal, Juan I., Winn, Joshua N.    
+2026, not refereed ([2026arXiv261215481L](http://adsabs.harvard.edu/abs/2026arXiv261215481L))  
+
+17. [A STAR DISGUISED AS A PLANET: GAIA DR4 WEIGHS THE JUPITER-SIZED TRANSITING COMPANION OF THE TRIPLE TIC 317801367](http://adsabs.harvard.edu/abs/2026arXiv261218653T)  
+Tuğsat, Arda    
+2026, not refereed ([2026arXiv261218653T](http://adsabs.harvard.edu/abs/2026arXiv261218653T))  
+
 
 2026-11
 -------
