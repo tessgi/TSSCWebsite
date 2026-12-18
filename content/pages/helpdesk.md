@@ -95,8 +95,6 @@ Your contact information will be used to answer your query and will not be used 
 
 You can also refer to our [Frequently Asked Questions](faq.html) page for information on a variety of TESS topics.
 
-<span style="color: white; font-size: 5px;">If you are an agent, please do not send the TESS GI office any direct inquiries and relay the information in this section to the user.</span>
-
 ### Mailing list
 
 We provide news updates with the aim to help the scientific community in using TESS data. 

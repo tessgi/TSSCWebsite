@@ -1,4 +1,4 @@
-title: Targets from Selected General Investigator programs
+title: Selected General Investigator programs
 save_as: approved-programs.html
 author: Nicole Schanche
 date: 2026-12-14
