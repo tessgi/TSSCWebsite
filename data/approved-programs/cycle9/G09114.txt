@@ -1,13 +1,3 @@
-# TESS Program G09114
-
-Title: A Systematic Search For Temporal Atmospheric Variability On Exoplanets
-
-PI: Wong, Ian - Space Telescope Science Institute
-
-Type: SMALL
-
-Summary: TESS light curves offer a full view of the orbital phase, capturing the transit, secondary eclipse, and sinusoidal phase modulations. The secondary eclipse depth and the shape of the modulations reveal key details about the planet s atmosphere. We propose to extend a systematic search for temporal atmospheric variability of hot Jupiters through Cycle 9, motivated by theoretical predictions and prior observational evidence. Combining Cycle 9 data with earlier cycles will extend the TESS time baseline and provide an additional measurement of targets observed only in 2-4 previous cycles, enabling a deeper investigation of atmospheric changes and improving phase-curve quality. This project maximizes TESS's scientific return by extracting all temporal information encoded in the light curves.
-
 
 # Sector 108 targets observed (2 min: 17, 20 s: 17)
 268766053,31.9091,-20.6618,11.76,G09058;G09114;G09031;20SECONDTARGET
@@ -78,3 +68,24 @@ Summary: TESS light curves offer a full view of the orbital phase, capturing the
 445903569,147.1745,-51.7566,10.24,G09058;G09114;G09126;20SECONDTARGET
 61538902,176.2991,-42.064,11.37,G09058;G09114;20SECONDTARGET
 272213425,180.165,-45.7995,11.11,G09058;G09114;20SECONDTARGET
+
+# Sector 112 targets observed (2 min: 19, 20 s: 19)
+19342878,124.0737,-8.6865,10.8,G09058;G09114;20SECONDTARGET
+178367144,123.3922,-1.9828,10.56,G09058;G09114;20SECONDTARGET
+379929661,130.5056,3.7106,9.61,G09058;G09114;20SECONDTARGET
+455096220,123.2507,4.787,11.9,G09058;G09114;20SECONDTARGET
+455135327,123.9498,5.8369,9.94,G09058;G09114;20SECONDTARGET
+1003831,130.2951,-16.0364,10.67,G09058;G09114;20SECONDTARGET
+118956453,135.4163,-20.7204,11.94,G09058;G09114;20SECONDTARGET
+348835438,134.7227,-13.3126,9.99,G09114;20SECONDTARGET
+53735810,158.2251,-34.99,11.25,G09058;G09114;20SECONDTARGET
+280655495,144.5376,-49.3352,10.81,G09058;G09114;20SECONDTARGET
+35516889,148.4166,-45.6591,11.6,G09058;G09114;20SECONDTARGET
+36452991,150.0627,-47.4452,11.94,G09058;G09114;G09031;20SECONDTARGET
+445903569,147.1745,-51.7566,10.24,G09058;G09114;G09126;20SECONDTARGET
+61538902,176.2991,-42.064,11.37,G09058;G09114;20SECONDTARGET
+15445551,185.3247,-52.8408,10.35,G09058;G09114;20SECONDTARGET
+21113347,186.7873,-48.9784,11.4,G09058;G09114;20SECONDTARGET
+272213425,180.165,-45.7995,11.11,G09058;G09114;20SECONDTARGET
+448098793,207.859,-69.7726,11.1,G09058;G09114;20SECONDTARGET
+404340025,195.8283,-49.6398,10.7,G09114;20SECONDTARGET
